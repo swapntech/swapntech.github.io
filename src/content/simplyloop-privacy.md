@@ -1,8 +1,8 @@
 ---
 title: SimplyLoop Privacy Policy
 # review = draft banner, noindex, excluded from sitemap. final = published.
-# Revision for version 1.0 (6), ad-free (RP-09D). Owner review pending; set to final only on acceptance.
-status: review
+# Owner accepted the 1.0 (6) ad-free revision (RP-09D) on 20 December 2026; publish on or after 21 December 2026.
+status: final
 ---
 **Effective date:** 21 December 2026
 
@@ -66,9 +66,13 @@ SimplyLoop is intended for players aged 13 and older and is not directed at chil
 
 ### Age signals from Google Play
 
-In some regions, the law requires app stores to share an age range with apps (for example California and Brazil, from 2027). Each time SimplyLoop starts, it asks Google Play, through the Play Age Signals API, whether such sharing applies to the user. Only where it does, it requests the user's age range. Google Play may show its own consent or verification screen. We receive only an age range, for example 13–15 or 18+, and only when Google Play shares it.
+SimplyLoop uses the Google Play Age Signals API to support age-appropriate experiences and comply with applicable legal requirements.
 
-We use the age range only to comply with the law and to provide an age-appropriate experience. It is never used for advertising, marketing, profiling or analytics, and never sent to advertising services. It is not stored: it is held in memory while the app runs.
+When the game starts, it requests age-related information from Google Play. The availability of this information depends on your region and applicable requirements.
+
+Any age-related information received is held temporarily in memory and is not stored by the game. It is used only for permitted compliance and age-appropriate experience purposes, never for advertising, marketing, profiling or analytics. It is not shared with advertising services.
+
+SimplyLoop does not directly ask you to provide your age or date of birth.
 
 If you are a parent or guardian and have a concern about information associated with a child, please contact us.
 
