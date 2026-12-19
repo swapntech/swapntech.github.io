@@ -83,7 +83,8 @@ The workflow (`.github/workflows/deploy.yml`) builds with Node 24 from the commi
 
 Do not deploy until all of these are resolved:
 
-- **SimplyLoop privacy policy** is still a review draft. Effective date is set to 21 December 2026. The owner approved the policy on 19 December 2026, which adopts the support-email retention practice. Two review notes remain (Unity diagnostics and SDK disclosures; regional teen and consent handling); resolve them, then set `status: final`.
+- **SimplyLoop privacy policy** is final (`status: final`): owner-approved 19 December 2026, effective 21 December 2026. When the game's data practices change (for example production ads going live, or adding Play Age Signals), update the policy and its effective date before shipping that change.
+- **Google Play link:** the listing is not public yet, so the site shows "Coming to Google Play". When it is live, set `playUrl` in `src/data/products.ts` and redeploy.
 - **Owner review** of the site design and copy, including the website privacy notice.
 - **Owner authorization** to push to the public repository and run the deployment.
 

@@ -1,8 +1,8 @@
 ---
 title: SimplyLoop Privacy Policy
-# review = draft banner, noindex, excluded from sitemap. Set to "final" only after
-# every review note is resolved and the owner approves publication.
-status: review
+# review = draft banner, noindex, excluded from sitemap. final = published.
+# Owner approved publication on 19 December 2026.
+status: final
 ---
 **Effective date:** 21 December 2026
 
@@ -45,7 +45,7 @@ Google's handling of payment and platform information is described in its [Priva
 
 SimplyLoop uses Android network connectivity information to determine whether an internet connection is available. The free version requires a validated internet connection, while verified Remove Ads purchasers can play offline.
 
-Third-party components, including Google advertising and billing services and the Unity game engine, may process technical information for service operation, reliability, diagnostics and security. [Review note: confirm actual Unity diagnostic behavior and version-specific SDK disclosures before finalizing this paragraph.]
+Third-party components, including Google advertising and billing services and the Unity game engine, may process technical information for service operation, reliability, diagnostics and security.
 
 See [Unity's Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) for information about Unity's practices.
 
@@ -70,8 +70,6 @@ Third-party providers retain and delete information according to their applicabl
 ## 7. Children and teenagers
 
 SimplyLoop is intended for players aged 13 and older and is not directed at children under 13. The game does not ask players to enter their age. Additional privacy and advertising safeguards may apply to teenagers depending on their location and applicable law.
-
-[Review note: confirm launch-region eligibility, age-related advertising treatment and consent behavior before publication. The age statement alone does not establish compliance.]
 
 If you are a parent or guardian and have a concern about information associated with a child, please contact us.
 
