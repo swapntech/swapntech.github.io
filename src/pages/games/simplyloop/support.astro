@@ -2,13 +2,13 @@
 import Article from '../../../layouts/Article.astro';
 import EmailButton from '../../../components/EmailButton.astro';
 
-// Answers reflect accepted SimplyLoop 1.0 behaviour. Do not add promises the
+// Answers reflect accepted SimplyLoop 1.0 (6) behaviour (ad-free for now). Do not add promises the
 // game does not support (cloud sync, accounts, guaranteed restore, refunds).
 const groups = [
   { id: 'playing', title: 'Playing', items: [
     { q: 'How do I play?', a: ['Tap a tile to rotate it. Turn the tiles until every energy path is connected and the board lights up.'] },
     { q: 'How does progression work?', a: ['SimplyLoop has 100 puzzles across four chapters: Awakening, Spectrum, Cascade and Harmony. Complete levels to open new ones and later chapters. You can replay levels you have already completed.'] },
-    { q: 'How do hints and level skips work?', a: ['If you are stuck, use a hint to get help with the current board, or skip the level. In the free version, the first hint on each level is free; further hints and skips are available by choosing to watch a rewarded ad. Remove Ads gives unlimited hints and skips.'] },
+    { q: 'How do hints and level skips work?', a: ['If you are stuck, use a hint to get help with the current board, or skip the level. SimplyLoop is currently ad-free, so hints and skips are free. Remove Ads keeps hints and skips unlimited, including in any future version that introduces ads.'] },
     { q: 'Can I change sound, haptics or motion?', a: ['Yes. Open Settings in the game to turn sound and haptics on or off and to enable reduced motion.'] },
   ]},
   { id: 'connection', title: 'Internet connection', items: [
@@ -16,7 +16,7 @@ const groups = [
     { q: 'Can I play offline?', a: ['Offline play is included with the optional Remove Ads purchase. Your purchase must first be verified with Google Play while you are online. After that, you can play without a connection.'] },
   ]},
   { id: 'purchases', title: 'Remove Ads and purchases', items: [
-    { q: 'What does Remove Ads include?', a: ['Remove Ads is an optional one-time purchase through Google Play. Once verified, it gives ad-free gameplay, unlimited hints and skips, and offline play.'] },
+    { q: 'What does Remove Ads include?', a: ['Remove Ads is an optional one-time purchase through Google Play. SimplyLoop is currently ad-free. Once verified, the purchase gives offline play and keeps SimplyLoop free of ads, with unlimited hints and skips, including in any future version that introduces ads. It is not a subscription.'] },
     { q: 'How do I restore my purchase?', a: ['Purchases are linked to the Google account you used on Google Play. Install SimplyLoop on a device signed in to that account, connect to the internet and open the game. The game checks your purchase with Google Play and restores Remove Ads when ownership is verified.', 'If it does not restore, check that you are signed in to the correct Google account and that your purchase appears in your Google Play order history, then email us.'] },
     { q: 'How do refunds work?', a: ['Payments are handled by Google Play, so refund requests follow Google Play’s refund policies. See <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play refund help</a>. If a refund is issued, Remove Ads may be removed once Google Play confirms the change.'] },
   ]},
@@ -25,8 +25,8 @@ const groups = [
     { q: 'What happens if I reinstall or change devices?', a: ['Uninstalling the game or clearing its storage may remove your progress and settings. Android backup may restore some app data depending on your device settings, but this is not guaranteed. A Remove Ads purchase is not lost: it can be restored through Google Play.'] },
   ]},
   { id: 'privacy', title: 'Ads and privacy', items: [
-    { q: 'What ads does SimplyLoop show?', a: ['The free version is designed to show occasional ads between completed levels and optional rewarded ads for hints and skips. SimplyLoop requests non-personalized ads.'] },
-    { q: 'Where can I review my privacy choices?', a: ['Where privacy choices are required in your region, you can review or change them from the game’s Settings. Read the <a href="/games/simplyloop/privacy/">SimplyLoop Privacy Policy</a> for details.'] },
+    { q: 'What ads does SimplyLoop show?', a: ['SimplyLoop currently shows no ads. If ads are introduced in a future update, we will update the privacy policy first. Ads would then be non-personalized and shown only where permitted for the player’s age and region. Players who bought Remove Ads will not see ads.'] },
+    { q: 'Where can I review my privacy choices?', a: ['The current version shows no ads, so it has no advertising privacy choices. If a future version shows ads, you will be able to review or change your choices from the game’s Settings where your region requires them. Read the <a href="/games/simplyloop/privacy/">SimplyLoop Privacy Policy</a> for details.'] },
     { q: 'How do I delete my data?', a: ['Game progress and settings stay on your device. You can delete them by clearing SimplyLoop’s storage in Android settings or uninstalling the game. To ask about information we hold, such as your support emails, email us. Information held by Google is managed through Google’s own privacy tools.'] },
   ]},
   { id: 'troubleshooting', title: 'Troubleshooting', items: [
