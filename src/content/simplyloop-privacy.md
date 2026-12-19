@@ -1,8 +1,8 @@
 ---
 title: SimplyLoop Privacy Policy
 # review = draft banner, noindex, excluded from sitemap. final = published.
-# Owner approved publication on 19 December 2026.
-status: final
+# Revision for version 1.0 (6), ad-free (RP-09D). Owner review pending; set to final only on acceptance.
+status: review
 ---
 **Effective date:** 21 December 2026
 
@@ -10,26 +10,17 @@ SimplyLoop is an Android puzzle game published by swapntech under the HalfMeteor
 
 ## 1. Game data and accounts
 
-SimplyLoop does not require a player account. The game stores puzzle progress, level selections, hint usage, game preferences and information used to manage advertising frequency on your device. If you purchase Remove Ads, the game also stores information needed to maintain your purchase entitlement.
+SimplyLoop does not require a player account. The game stores puzzle progress, level selections, hint usage and game preferences on your device. Information used to manage advertising frequency is stored only in a version that shows ads; the current version does not. If you purchase Remove Ads, the game also stores information needed to maintain your purchase entitlement.
 
 The game does not operate a developer-managed server for storing player progress. Android backup and device transfer features may copy or restore certain app data, depending on device settings and applicable app backup rules.
 
 ## 2. Advertising and privacy choices
 
-The free version of SimplyLoop is designed to display occasional interstitial advertisements and optional rewarded advertisements using Google AdMob. Production advertising is currently disabled in the release candidate.
+SimplyLoop currently shows no ads. The game does not request or display ads, and does not show an advertising consent form.
 
-When advertising services are used, Google may process information including:
+The Google Mobile Ads SDK remains packaged in the app for a possible future ad-supported version. Its Android start-up component may run when the app opens. In our testing we observed no ad requests, but we cannot rule out limited technical processing by that component, such as processing of IP addresses or device information by Google.
 
-- IP addresses, which may indicate approximate location;
-- device, advertising and app identifiers;
-- interactions with the game and advertisements;
-- diagnostic and performance information.
-
-This information may be used for advertising delivery, measurement, frequency management, security and fraud prevention. SimplyLoop is configured to request non-personalized advertisements. Non-personalized advertising can still involve processing identifiers and other information.
-
-Google's User Messaging Platform may process information needed to determine applicable privacy requirements and record your privacy choices. Where required and available, you can review or change these choices through the game's settings. Advertising availability depends on applicable requirements and your choices.
-
-A verified Remove Ads purchase stops in-game advertisement delivery. This does not necessarily prevent all processing by platform services or installed third-party software components.
+If ads are introduced in a future update, we will update this policy before that update is released. We will then serve non-personalized ads only, and only where we have verified that ads are permitted for the user's age and region. Advertising choices would then be available through the game's settings where required.
 
 For more information, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 
@@ -39,13 +30,15 @@ SimplyLoop offers an optional one-time Remove Ads purchase through Google Play B
 
 The game processes purchase status, product identifiers, purchase tokens and signed purchase information to verify, acknowledge and restore your entitlement. Local purchase proof is retained to support entitlement continuity, including eligible offline play. Google Play may retain purchase records associated with your Google account.
 
+Remove Ads is a one-time purchase that keeps SimplyLoop free of ads permanently, including in any future version that introduces ads. It also gives unlimited hints and skips and offline play.
+
 Google's handling of payment and platform information is described in its [Privacy Policy](https://policies.google.com/privacy).
 
 ## 4. Diagnostics and connectivity
 
 SimplyLoop uses Android network connectivity information to determine whether an internet connection is available. The free version requires a validated internet connection, while verified Remove Ads purchasers can play offline.
 
-Third-party components, including Google advertising and billing services and the Unity game engine, may process technical information for service operation, reliability, diagnostics and security.
+Third-party components, including Google advertising and billing services and the Unity game engine, may process technical information for service operation, reliability, diagnostics and security. Google Play Billing includes logging that, according to Google, provides insight into billing API usage (such as success and failure) and service connection issues, and may send that information to Google.
 
 See [Unity's Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) for information about Unity's practices.
 
@@ -69,7 +62,13 @@ Third-party providers retain and delete information according to their applicabl
 
 ## 7. Children and teenagers
 
-SimplyLoop is intended for players aged 13 and older and is not directed at children under 13. The game does not ask players to enter their age. Additional privacy and advertising safeguards may apply to teenagers depending on their location and applicable law.
+SimplyLoop is intended for players aged 13 and older and is not directed at children under 13. The game does not ask players to enter their age. Additional privacy safeguards may apply to teenagers depending on their location and applicable law. If a future version shows ads, users whose age is under 13 or unknown will not be shown ads, and teenagers will receive additional advertising protections.
+
+### Age signals from Google Play
+
+In some regions, the law requires app stores to share an age range with apps (for example California and Brazil, from 2027). Each time SimplyLoop starts, it asks Google Play, through the Play Age Signals API, whether such sharing applies to the user. Only where it does, it requests the user's age range. Google Play may show its own consent or verification screen. We receive only an age range, for example 13–15 or 18+, and only when Google Play shares it.
+
+We use the age range only to comply with the law and to provide an age-appropriate experience. It is never used for advertising, marketing, profiling or analytics, and never sent to advertising services. It is not stored: it is held in memory while the app runs.
 
 If you are a parent or guardian and have a concern about information associated with a child, please contact us.
 
