@@ -1,9 +1,33 @@
 ---
 import Article from '../../layouts/Article.astro';
+import Icon from '../../components/Icon.astro';
+import { site } from '../../data/site';
+import EmailButton from '../../components/EmailButton.astro';
 ---
-<Article title="Contact" description="Get in touch about Swapntech projects.">
-  <div class="notice"><strong>Contact details pending</strong><p>The public support email will be added after the owner confirms the monitored address.</p></div>
+<Article title="Contact" fullTitle="Contact — Swapntech" description="How to reach swapntech for game support, privacy requests and general questions." art="contact">
+  <div class="contact-card">
+    <div>
+      <p class="tag">Support and privacy email</p>
+      <p>Published by {site.publisher}. We handle all requests by email.</p>
+    </div>
+    <EmailButton subject="Swapntech enquiry" label="Send an email" />
+  </div>
+
+  <h2>What we can help with</h2>
+  <ul>
+    <li><strong>Game support:</strong> gameplay questions, bugs, and Remove Ads purchases or restoration for SimplyLoop.</li>
+    <li><strong>Privacy requests:</strong> questions about our privacy notices, or requests about information we hold.</li>
+    <li><strong>General questions</strong> about Swapntech and its products.</li>
+  </ul>
+  <p>For game problems, it helps to include your app version, device model and Android version. Please never send passwords, payment card details or purchase tokens.</p>
+
   <h2>SimplyLoop</h2>
-  <p>Looking for help with the puzzle game? Visit the dedicated support page.</p>
-  <a class="button" href="/games/simplyloop/support/">SimplyLoop support <span aria-hidden="true">→</span></a>
+  <p>Many questions are answered in the player FAQ.</p>
+  <div class="link-row">
+    <a class="button" href="/games/simplyloop/support/">SimplyLoop support <Icon name="arrow-right" size={18} /></a>
+    <a class="button secondary" href="/games/simplyloop/privacy/">SimplyLoop privacy</a>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>Read how we handle information on this website in the <a href="/privacy/">website privacy notice</a>.</p>
 </Article>

@@ -1,9 +1,0 @@
-# WEB-02–04 local verification — 2026-12-19 IST
-Status: REVIEW, owner visual and proposed copy review pending.
-
-- Node v24.24.0, Astro 7.5.2 (exact dependency lock). Static production build passed; seven routes generated. No deployment workflow, external analytics, site form or client JS required.
-- Source archives matched both accepted SHA-256 records; CRC checks passed. SimplyLoop internal SHA256SUMS 71/71 passed. Every shipped artwork/license file compared byte-for-byte to exact source archive member (see asset-provenance.txt).
-- Headless Chromium screenshot and smoke test: 7 routes × desktop 1440, mobile 390, narrow 320 = 21 checks; no horizontal overflow, one h1 each, no broken images, no console page errors; seven internal paths HTTP 200; anchor targets valid; FAQ mouse/keyboard and keyboard skip link passed. No external browser requests from tested page navigation.
-- Screenshots reviewed on desktop and mobile. This checks basic responsiveness and interaction, not a full accessibility audit, cross-browser/device QA or public HTTPS verification. First system chromium launcher was incomplete; temporary headless Chromium was used outside website dependencies. No source game checks repeated.
-- Local test: serve dist with python3 -m http.server 8765 --bind 127.0.0.1 --directory dist; run evidence/browser-smoke.py with test-only Python Playwright and CHROMIUM_PATH pointing to installed headless Chromium. This is an optional smoke check, not a required application dependency.
-- Copy provisional; no approved live store URL, real gameplay screenshots, monitored support address, final privacy text, optional terms or verified app-ads.txt yet. Review policies are placeholder routes only. No public push, deployment, game source or account changes, paid spend or production ads.

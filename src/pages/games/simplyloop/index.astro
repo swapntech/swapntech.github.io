@@ -1,31 +1,177 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
 import Resource from '../../../components/Resource.astro';
+import Icon from '../../../components/Icon.astro';
+import { simplyloop as p } from '../../../data/products';
+import { site } from '../../../data/site';
+import featureGraphic from '../../../assets/simplyloop/feature-graphic-1024x500.png';
+import shot1 from '../../../assets/simplyloop/screenshots/01-SimplyLoop.png';
+import shot2 from '../../../assets/simplyloop/screenshots/02-SimplyLoop.png';
+import shot3 from '../../../assets/simplyloop/screenshots/03-SimplyLoop.png';
+import shot4 from '../../../assets/simplyloop/screenshots/04-SimplyLoop.png';
+import shot5 from '../../../assets/simplyloop/screenshots/05-SimplyLoop.png';
+import shot6 from '../../../assets/simplyloop/screenshots/06-SimplyLoop.png';
+
+// Approved V4 promotional screenshots, in approved store order.
+const screenshots = [
+  { src: shot1, alt: 'Rotate. Connect. Illuminate. A solved Cascade level 45 board with teal, purple and amber energy paths.' },
+  { src: shot2, alt: 'Find the perfect connection. A Harmony level 82 board in progress, with some paths still unconnected.' },
+  { src: shot3, alt: '100 puzzles. Four chapters. The chapter list showing Awakening, Spectrum, Cascade and Harmony.' },
+  { src: shot4, alt: 'Enjoy the satisfying glow. A solved Cascade level 44 board with glowing connected paths.' },
+  { src: shot5, alt: 'Challenge your mind. A Spectrum level 30 board in progress.' },
+  { src: shot6, alt: 'Master the flow of energy. The solved Harmony level 100 board.' },
+];
+
+const features = [
+  { icon: 'rotate', title: 'Intuitive tap-to-rotate controls', text: 'Tap a tile to turn it and line up the energy paths.' },
+  { icon: 'connect', title: '100 thoughtfully designed levels', text: 'Start with simple connections and progress to intricate challenges.' },
+  { icon: 'glow', title: 'Satisfying light and sound', text: 'Minimalist visuals, smooth animations, light effects and gentle sound feedback.' },
+  { icon: 'support', title: 'Hints when you need them', text: 'Get a little help on a tricky board, or skip a level when you are stuck.' },
+  { icon: 'shuffle', title: 'Replay and master', text: 'Replay completed levels and master each chapter.' },
+  { icon: 'shield', title: 'Comfort settings', text: 'Adjust sound, haptics and reduced motion to suit you.' },
+];
+
+const chapters = [
+  { name: 'Awakening', levels: 10, range: 'Levels 1–10' },
+  { name: 'Spectrum', levels: 25, range: 'Levels 11–35' },
+  { name: 'Cascade', levels: 35, range: 'Levels 36–70' },
+  { name: 'Harmony', levels: 30, range: 'Levels 71–100' },
+];
+
+const description = `${p.storeTitle} — ${p.shortDescription} A minimalist logic puzzle game by ${p.studio} for Android.`;
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'VideoGame',
+  name: p.name,
+  alternateName: p.storeTitle,
+  description: p.shortDescription,
+  url: `${site.origin}${p.href}`,
+  image: `${site.origin}/brands/simplyloop/play-icon-512.png`,
+  genre: 'Puzzle',
+  gamePlatform: 'Android',
+  operatingSystem: 'Android',
+  applicationCategory: 'GameApplication',
+  inLanguage: 'en',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 13 },
+  author: { '@type': 'Organization', name: p.studio },
+  publisher: { '@type': 'Organization', name: site.publisher, url: `${site.origin}/` },
+}];
 ---
-<Base title="SimplyLoop" description="An abstract energy-connection puzzle by HalfMeteor Games." game={true}>
+<Base title={p.name} fullTitle={`${p.storeTitle} — ${p.studio}`} description={description} game={true} schema={schema}>
   <div class="container">
-    <section class="game-hero">
+    <section class="game-hero" aria-labelledby="game-title">
+      <svg class="game-hero-grid" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <circle cx="900" cy="280" r="190" fill="none" stroke="#20F4DE" stroke-opacity=".12" stroke-width="1.5" />
+        <circle cx="900" cy="280" r="260" fill="none" stroke="#20F4DE" stroke-opacity=".08" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round" />
+        <circle cx="900" cy="280" r="340" fill="none" stroke="#06B9F1" stroke-opacity=".06" stroke-width="1.5" />
+      </svg>
       <div class="game-copy">
-        <p class="eyebrow">SimplyLoop · Puzzle game</p>
-        <h1>Find the <span>connection.</span></h1>
-        <p>Turn pieces to build luminous pathways, discover how they fit together and work toward the solution.</p>
-        <a class="button" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
-        <img class="studio-logo" src="/brands/halfmeteor/horizontal-white-512.png" alt="HalfMeteor Games" width="512" height="159" />
+        <p class="chip chip-dark"><span class="chip-dot"></span>{p.kind}</p>
+        <h1 id="game-title"><span class="visually-hidden">{p.name}: </span>Rotate. Connect. <em>Illuminate.</em></h1>
+        <p>{p.shortDescription}</p>
+        <div class="hero-actions">
+          {p.playUrl
+            ? <a class="button button-glow" href={p.playUrl} rel="noopener">Get it on Google Play <Icon name="arrow-up-right" size={18} /></a>
+            : <p class="coming-soon"><span class="chip-dot"></span>Coming to Google Play</p>}
+          <a class="text-link text-link-dark" href="#screenshots">See screenshots <Icon name="arrow-down" size={16} /></a>
+        </div>
+        <img class="studio-logo" src="/brands/halfmeteor/horizontal-white-512.png" alt="A game by HalfMeteor Games" width="512" height="159" />
       </div>
-      <div class="game-art"><img src="/brands/simplyloop/stacked-luminous-1200.png" alt="Approved SimplyLoop symbol and wordmark" width="1200" height="893" /></div>
+      <div class="game-art"><img src="/brands/simplyloop/stacked-luminous-1200.png" alt="SimplyLoop" width="1200" height="893" fetchpriority="high" /></div>
     </section>
-    <section id="how-it-works" class="game-section">
-      <h2>One puzzle at a time.</h2>
-      <p>SimplyLoop is an abstract energy puzzle built around rotating pieces and connecting paths.</p>
-      <div class="steps">
-        <div class="step"><div class="step-symbol" aria-hidden="true">↻</div><h3>Rotate pieces</h3><p>Change the orientation of a piece to find its place in the connection.</p></div>
-        <div class="step"><div class="step-symbol" aria-hidden="true">⤬</div><h3>Connect paths</h3><p>Explore how the pieces link together as you build the energy route.</p></div>
-        <div class="step"><div class="step-symbol" aria-hidden="true">✦</div><h3>Illuminate</h3><p>Complete the connections required by the puzzle.</p></div>
+
+    <section class="game-intro" aria-labelledby="intro-title">
+      <div class="game-intro-copy">
+        <p class="eyebrow">About the game</p>
+        <h2 id="intro-title">A minimalist energy puzzle.</h2>
+        <p>Discover SimplyLoop, a minimalist energy puzzle game where every rotation brings you closer to lighting up the board.</p>
+        <p>Tap to rotate tiles, connect energy paths and solve satisfying logic puzzles. Start with simple connections and progress through increasingly intricate challenges.</p>
       </div>
+      <Image class="game-intro-art" src={featureGraphic} alt="SimplyLoop feature graphic: the SimplyLoop wordmark and the line Rotate. Connect. Illuminate., beside a glowing solved puzzle board." widths={[600, 1024]} sizes="(max-width: 980px) 100vw, 560px" loading="lazy" />
     </section>
+
+    <section class="game-section" aria-labelledby="features-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Gameplay</p><h2 id="features-title">Simple to learn, rewarding to master.</h2></div>
+      </div>
+      <ul class="steps" role="list">
+        {features.map((f) => (
+          <li class="step"><span class="step-symbol"><Icon name={f.icon} size={24} /></span><h3>{f.title}</h3><p>{f.text}</p></li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="screenshots" class="gallery-section" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Screenshots</p><h2 id="gallery-title">See it glow.</h2></div>
+        <p class="gallery-hint" aria-hidden="true">Scroll <Icon name="arrow-right" size={16} /></p>
+      </div>
+      <ul class="gallery" role="list" tabindex="0" aria-label="SimplyLoop screenshots, scrollable">
+        {screenshots.map((s) => (
+          <li><Image src={s.src} alt={s.alt} widths={[300, 540]} sizes="(max-width: 650px) 62vw, 270px" loading="lazy" /></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="game-section" aria-labelledby="chapters-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Progression</p><h2 id="chapters-title">100 puzzles. Four chapters.</h2></div>
+      </div>
+      <p class="section-lead">Explore Awakening, Spectrum, Cascade and Harmony as you discover new challenges and master the flow of energy.</p>
+      <ol class="chapters" role="list">
+        {chapters.map((c, i) => (
+          <li class="chapter" style={`--i:${i}`}>
+            <span class="chapter-num">0{i + 1}</span>
+            <h3>{c.name}</h3>
+            <p>{c.levels} levels · {c.range}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="game-section" aria-labelledby="play-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Make it your experience</p><h2 id="play-title">Free to play, or ad-free with Remove Ads.</h2></div>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free play</h3>
+          <ul>
+            <li>All 100 puzzles and four chapters.</li>
+            <li>Supported by ads.</li>
+            <li>Hints and level skips available.</li>
+            <li>An internet connection is required.</li>
+          </ul>
+        </div>
+        <div class="plan plan-accent">
+          <h3>Remove Ads <span>one-time purchase</span></h3>
+          <ul>
+            <li>Ad-free gameplay.</li>
+            <li>Unlimited hints and skips.</li>
+            <li>Offline play.</li>
+            <li>Ownership verified through Google Play.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine-print">Remove Ads is an optional in-app purchase through Google Play. Its benefits apply once your purchase has been verified. See <a href="/games/simplyloop/support/#purchases">purchase help</a>.</p>
+    </section>
+
+    <section class="get-game" aria-labelledby="get-title">
+      <img src="/brands/simplyloop/play-icon-512.png" alt="" width="512" height="512" loading="lazy" />
+      <div>
+        <h2 id="get-title">{p.storeTitle}</h2>
+        <p>{p.playUrl ? 'Available on Google Play for Android.' : 'SimplyLoop is coming to Google Play for Android. This page will link to the store listing once it is available.'}</p>
+        <p class="get-credit">A game by {p.studio} · Published by {site.publisher} · For players aged 13+</p>
+      </div>
+      {p.playUrl
+        ? <a class="button button-glow" href={p.playUrl} rel="noopener">Get it on Google Play <Icon name="arrow-up-right" size={18} /></a>
+        : <p class="coming-soon">Coming to Google Play</p>}
+    </section>
+
     <div class="game-links">
-      <Resource href="/games/simplyloop/support/" title="Player support" description="Help with gameplay and purchases." />
-      <Resource href="/games/simplyloop/privacy/" title="Privacy policy" description="App privacy information — pending review." />
+      <Resource href={p.supportHref} title="Player support" description="FAQ, purchases, troubleshooting and contact." icon="support" tone="mint" />
+      <Resource href={p.privacyHref} title="Privacy policy" description="How SimplyLoop handles information." icon="shield" tone="butter" />
     </div>
   </div>
 </Base>

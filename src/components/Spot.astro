@@ -1,0 +1,74 @@
+---
+import { spark } from '../lib/spark';
+// Small flat spot illustrations. Decorative: hidden from assistive tech.
+const { name } = Astro.props;
+---
+<svg class={`spot spot-${name}`} viewBox="0 0 220 180" aria-hidden="true" focusable="false">
+  {name === 'contact' && (
+    <>
+      <circle cx="116" cy="92" r="74" fill="#FCE3D8" />
+      <path d="M40 142c30 8 56-6 62-28s-14-34-28-22 4 40 40 36 52-34 64-58" fill="none" stroke="#1F2142" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round" />
+      <g class="float">
+        <path d="M118 66l76-30-30 82-20-30Z" fill="#FFFDF9" />
+        <path d="M144 88l50-52-56 38Z" fill="#F4A58A" />
+        <path d="M144 88v26l10-12Z" fill="#E28C70" />
+      </g>
+      <path d={spark(58, 48, 10)} fill="#F3D48A" />
+      <path d={spark(186, 146, 7)} fill="#1F2142" />
+    </>
+  )}
+  {name === 'support' && (
+    <>
+      <circle cx="110" cy="92" r="74" fill="#DDF1E6" />
+      <g class="float">
+        <rect x="34" y="44" width="102" height="62" rx="24" fill="#FFFDF9" />
+        <path d="M58 104l-8 20 26-18Z" fill="#FFFDF9" />
+        <circle cx="66" cy="75" r="6" fill="#1F2142" /><circle cx="86" cy="75" r="6" fill="#1F2142" opacity=".6" /><circle cx="106" cy="75" r="6" fill="#1F2142" opacity=".3" />
+      </g>
+      <g class="float" style="--d:-3s">
+        <rect x="102" y="92" width="86" height="54" rx="22" fill="#A9DCC4" />
+        <path d="M168 144l8 18-24-16Z" fill="#A9DCC4" />
+        <path d="M130 119l9 9 18-18" fill="none" stroke="#1F2142" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d={spark(186, 42, 10)} fill="#F4A58A" />
+    </>
+  )}
+  {name === 'privacy' && (
+    <>
+      <circle cx="110" cy="92" r="74" fill="#FBF0D2" />
+      <g class="float">
+        <path d="M84 82V66a26 26 0 0 1 52 0v16" fill="none" stroke="#1F2142" stroke-width="10" stroke-linecap="round" />
+        <rect x="66" y="78" width="88" height="74" rx="24" fill="#F3D48A" />
+        <circle cx="110" cy="108" r="10" fill="#1F2142" />
+        <rect x="105" y="112" width="10" height="20" rx="5" fill="#1F2142" />
+      </g>
+      <path d={spark(176, 52, 11)} fill="#1F2142" />
+      <path d={spark(44, 130, 8)} fill="#F4A58A" />
+    </>
+  )}
+  {name === 'lost' && (
+    <>
+      <circle cx="110" cy="92" r="74" fill="#E9E5FB" />
+      <path d="M22 150c40-6 70-30 74-58" fill="none" stroke="#1F2142" stroke-opacity=".4" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round" />
+      <g class="float">
+        <ellipse cx="126" cy="80" rx="56" ry="15" fill="none" stroke="#1F2142" stroke-width="5" transform="rotate(-18 126 80)" />
+        <circle cx="126" cy="80" r="34" fill="#F4A58A" />
+        <path d="M94 92a56 15 0 0 0 86-30" fill="none" stroke="#1F2142" stroke-width="5" stroke-linecap="round" transform="rotate(-6 126 80)" />
+        <circle cx="114" cy="70" r="6" fill="#E28C70" /><circle cx="136" cy="92" r="4" fill="#E28C70" />
+      </g>
+      <path d={spark(52, 46, 10)} fill="#1F2142" />
+      <path d={spark(192, 146, 8)} fill="#F3D48A" />
+    </>
+  )}
+  {name === 'game' && (
+    <>
+      <circle cx="110" cy="92" r="74" fill="#0E2442" />
+      <g class="float">
+        <rect x="62" y="44" width="96" height="96" rx="26" fill="#142E52" />
+        <path d="M110 44a48 48 0 0 0 48 48" fill="none" stroke="#20F4DE" stroke-width="12" stroke-linecap="round" />
+        <path d="M62 92h24" stroke="#06B9F1" stroke-width="12" stroke-linecap="round" />
+      </g>
+      <path d={spark(184, 40, 10)} fill="#20F4DE" />
+    </>
+  )}
+</svg>

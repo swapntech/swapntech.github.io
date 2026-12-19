@@ -1,3 +1,0 @@
-HalfMeteor Games — production candidate. 12 outlined SVG variants; 57 transparent PNGs. Full-color icon copied unchanged from V4. Wordmarks use uploaded Exo 2 static font outlines, with manual tracking and advance positioning; browser kerning and exact optical alignment not verified. Clear space included in logo canvas. Full-color wordmark intended for dark backgrounds. Compact differs in icon ratio. No font files included. Review before final release.
-
-Correction: monochrome crater masks replaced with even-odd compound paths. All 38 monochrome PNGs checked at four crater centers; full-color files byte-identical.

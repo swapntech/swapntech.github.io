@@ -1,3 +1,4 @@
-# Local preview only. Replace only after explicit publication approval.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://swapntech.github.io/sitemap.xml
