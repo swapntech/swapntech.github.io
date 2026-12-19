@@ -1,0 +1,44 @@
+---
+import '../styles/global.css';
+const {title, description, game = false} = Astro.props;
+const current = Astro.url.pathname;
+const active = (path: string) => path === '/' ? current === '/' : current.startsWith(path);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content={game ? '#061329' : '#f7f7f3'} />
+  <title>{title} — Swapntech</title>
+  {game && <link rel="icon" href="/brands/simplyloop/symbol-dark-64.png" type="image/png" />}
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Swapntech home">swapn<span>tech.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current={active('/') ? 'page' : undefined}>Home</a>
+        <a href="/games/simplyloop/" aria-current={active('/games/') ? 'page' : undefined}>Games</a>
+        <a class="nav-contact" href="/contact/" aria-current={active('/contact/') ? 'page' : undefined}>Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1"><slot /></main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="/">swapn<span>tech.</span></a><p>Games and software.</p></div>
+      <div class="footer-links">
+        <a href="/games/simplyloop/">SimplyLoop</a>
+        <a href="/games/simplyloop/support/">Support</a>
+        <a href="/privacy/">Website privacy</a>
+      </div>
+      <p>© {new Date().getFullYear()} Swapntech</p>
+    </div>
+  </footer>
+  <div class="preview-note">Private design preview · Not published</div>
+</body>
+</html>

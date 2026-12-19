@@ -1,0 +1,7 @@
+---
+const {href, title, description, symbol = '↗'} = Astro.props;
+---
+<a class="resource" href={href}>
+  <span class="resource-icon" aria-hidden="true">{symbol}</span>
+  <div><h3>{title}</h3><p>{description}</p></div>
+</a>

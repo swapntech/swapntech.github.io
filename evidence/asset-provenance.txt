@@ -1,0 +1,7 @@
+simplyloop archive sha256: 6b3ce541db377640f18e6cff10fe877a1d6d8328f61f07fa53ec8acd2a3bd098, CRC: PASS
+Byte-identical: SimplyLoop-A01-v1/png/stacked-luminous-1200.png -> public/brands/simplyloop/stacked-luminous-1200.png
+Byte-identical: SimplyLoop-A01-v1/notes/Poppins-OFL.txt -> public/brands/simplyloop/Poppins-OFL.txt
+Byte-identical: SimplyLoop-A01-v1/png/symbol-dark-64.png -> public/brands/simplyloop/symbol-dark-64.png
+halfmeteor archive sha256: ed1fc153792e3178007ad4eb5c28e486e065331230bc176f6658b076d317cf72, CRC: PASS
+Byte-identical: horizontal-dark-512.png -> public/brands/halfmeteor/horizontal-dark-512.png
+Byte-identical: horizontal-white-512.png -> public/brands/halfmeteor/horizontal-white-512.png

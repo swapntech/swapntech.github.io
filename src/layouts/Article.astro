@@ -1,0 +1,12 @@
+---
+import Base from './Base.astro';
+const {title, description, game=false} = Astro.props;
+---
+<Base title={title} description={description} game={game}>
+  <div class="container"><article class="article">
+    <div class="breadcrumb"><a href="/">Home</a><span>/</span>{game && <><a href="/games/simplyloop/">SimplyLoop</a><span>/</span></>}{title}</div>
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+    <slot />
+  </article></div>
+</Base>

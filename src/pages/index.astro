@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Resource from '../components/Resource.astro';
+---
+<Base title="Home" description="Independent games and software from Swapntech.">
+  <div class="container">
+    <section class="hero">
+      <h1>Simple ideas.<br/><span class="accent">Thoughtful software.</span></h1>
+      <div class="hero-intro">
+        <p>Swapntech is home to independent games and software, made with care and a focus on the everyday experience.</p>
+        <a class="button" href="#products">Explore our projects <span aria-hidden="true" class="arrow">↓</span></a>
+      </div>
+    </section>
+    <section id="products" aria-labelledby="products-title">
+      <div class="section-heading"><h2 id="products-title">Our work</h2><p>Games</p></div>
+      <div class="feature">
+        <div class="feature-visual">
+          <img src="/brands/simplyloop/stacked-luminous-1200.png" alt="SimplyLoop — luminous circuit symbol and wordmark" width="1200" height="893" />
+        </div>
+        <div class="feature-content">
+          <p class="eyebrow">Energy connection puzzle</p>
+          <h2>SimplyLoop</h2>
+          <p>Rotate pieces, connect luminous paths and solve one puzzle at a time. A game by HalfMeteor Games.</p>
+          <a class="button" href="/games/simplyloop/">Discover SimplyLoop <span aria-hidden="true" class="arrow">→</span></a>
+          <img class="studio-logo" src="/brands/halfmeteor/horizontal-dark-512.png" alt="HalfMeteor Games" width="512" height="159" />
+        </div>
+      </div>
+    </section>
+    <div class="resource-row">
+      <Resource href="/games/simplyloop/support/" title="Player support" description="Game help and common questions." symbol="↗" />
+      <Resource href="/games/simplyloop/privacy/" title="Game privacy" description="SimplyLoop privacy information." symbol="↗" />
+      <Resource href="/contact/" title="Contact" description="Get in touch with Swapntech." symbol="↗" />
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Resource from '../../../components/Resource.astro';
+---
+<Base title="SimplyLoop" description="An abstract energy-connection puzzle by HalfMeteor Games." game={true}>
+  <div class="container">
+    <section class="game-hero">
+      <div class="game-copy">
+        <p class="eyebrow">SimplyLoop · Puzzle game</p>
+        <h1>Find the <span>connection.</span></h1>
+        <p>Turn pieces to build luminous pathways, discover how they fit together and work toward the solution.</p>
+        <a class="button" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+        <img class="studio-logo" src="/brands/halfmeteor/horizontal-white-512.png" alt="HalfMeteor Games" width="512" height="159" />
+      </div>
+      <div class="game-art"><img src="/brands/simplyloop/stacked-luminous-1200.png" alt="Approved SimplyLoop symbol and wordmark" width="1200" height="893" /></div>
+    </section>
+    <section id="how-it-works" class="game-section">
+      <h2>One puzzle at a time.</h2>
+      <p>SimplyLoop is an abstract energy puzzle built around rotating pieces and connecting paths.</p>
+      <div class="steps">
+        <div class="step"><div class="step-symbol" aria-hidden="true">↻</div><h3>Rotate pieces</h3><p>Change the orientation of a piece to find its place in the connection.</p></div>
+        <div class="step"><div class="step-symbol" aria-hidden="true">⤬</div><h3>Connect paths</h3><p>Explore how the pieces link together as you build the energy route.</p></div>
+        <div class="step"><div class="step-symbol" aria-hidden="true">✦</div><h3>Illuminate</h3><p>Complete the connections required by the puzzle.</p></div>
+      </div>
+    </section>
+    <div class="game-links">
+      <Resource href="/games/simplyloop/support/" title="Player support" description="Help with gameplay and purchases." />
+      <Resource href="/games/simplyloop/privacy/" title="Privacy policy" description="App privacy information — pending review." />
+    </div>
+  </div>
+</Base>
