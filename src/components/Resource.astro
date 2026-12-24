@@ -1,9 +1,0 @@
----
-import Icon from './Icon.astro';
-const { href, title, description, icon = 'arrow-up-right', tone = 'lilac' } = Astro.props;
----
-<a class="resource" href={href}>
-  <span class={`resource-icon tone-${tone}`}><Icon name={icon} size={22} /></span>
-  <span class="resource-text"><span class="resource-title">{title}</span><span class="resource-desc">{description}</span></span>
-  <span class="resource-arrow"><Icon name="arrow-up-right" size={18} /></span>
-</a>
