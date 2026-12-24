@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://swapntech.github.io/sitemap.xml
